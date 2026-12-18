@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "license": "AGPL-3.0-or-later",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.0.0",
     "pnpm": ">=10.0.0"
@@ -49,11 +49,5 @@
     "@sdkwork/app-topology": "workspace:*",
     "@types/node": "^25.9.2",
     "typescript": "^6.0.2"
-  },
-  "pnpm": {
-    "overrides": {
-      "react": "19.3.1",
-      "react-dom": "19.3.1"
-    }
   }
 }

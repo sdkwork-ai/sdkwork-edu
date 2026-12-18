@@ -12,9 +12,6 @@ packages:
   - "../sdkwork-sdk-commons/sdkwork-sdk-common-typescript"
   - "../sdkwork-drive/sdks/sdkwork-drive-app-sdk/sdkwork-drive-app-sdk-typescript"
 
-onlyBuiltDependencies:
-  - esbuild
-
 catalog:
   "@types/node": ^25.9.2
   "@vitejs/plugin-react": ^6.0.5
@@ -47,3 +44,10 @@ catalog:
 overrides:
   react: 19.3.1
   react-dom: 19.3.1
+autoInstallPeers: true
+strictPeerDependencies: false
+linkWorkspacePackages: true
+preferWorkspacePackages: true
+resolutionMode: highest
+allowBuilds:
+  esbuild: true
